@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore - Votre boutique en ligne</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h1><i class="fas fa-shopping-cart"></i> TechStore</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#produits">Produits</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn-search"><i class="fas fa-search"></i></button>
+                <button class="btn-cart"><i class="fas fa-shopping-cart"></i> <span class="cart-count">3</span></button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <div class="hero-content">
+            <h2>Les meilleurs produits tech à prix imbattables</h2>
+            <p>Découvrez notre sélection exclusive de smartphones, ordinateurs et accessoires</p>
+            <button class="btn-primary">Découvrir maintenant</button>
+        </div>
+        <div class="hero-image">
+            <img src="image-hero.png" alt="Produits tech">
+        </div>
+    </section>
+
+    <!-- Produits Populaires -->
+    <section id="produits" class="products-section">
+        <div class="container">
+            <h2 class="section-title">Produits Populaires</h2>
+            <div class="products-grid">
+                
+                <!-- Produit 1 -->
+                <div class="product-card">
+                    <div class="product-badge">-20%</div>
+                    <img src="iphone14.png" alt="iPhone 14 Pro" class="product-image">
+                    <div class="product-info">
+                        <h3 class="product-title">iPhone 14 Pro</h3>
+                        <p class="product-description">Le dernier smartphone Apple avec écran Dynamic Island</p>
+                        <div class="product-price">
+                            <span class="current-price">1000$</span>
+                            <span class="old-price">850$</span>
+                        </div>
+                        <div class="product-rating">
+                            <span class="rating-count">(130)</span>
+                        </div>
+                        <button class="btn-add-cart">
+                            <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Produit 2 -->
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="MacBook Pro" class="product-image">
+                    <div class="product-info">
+                        <h3 class="product-title">MacBook Pro 16"</h3>
+                        <p class="product-description">Puissance extrême avec la puce M2 Max</p>
+                        <div class="product-price">
+                            <span class="current-price">3 299$</span>
+                        </div>
+                        <div class="product-rating">
+                         <span class="rating-count">(64)</span>
+                        </div>
+                        <button class="btn-add-cart">
+                            <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Produit 3 -->
+                <div class="product-card">
+                    <div class="product-badge">Nouveau</div>
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="AirPods Pro" class="product-image">
+                    <div class="product-info">
+                        <h3 class="product-title">AirPods Pro 2</h3>
+                        <p class="product-description">Réduction de bruit active et audio spatial</p>
+                        <div class="product-price">
+                            <span class="current-price">179$</span>
+                        </div>
+                        <div class="product-rating">
+                            <span class="rating-count">(89)</span>
+                        </div>
+                        <button class="btn-add-cart">
+                            <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Produit 4 -->
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1600003263720-95b45a4035d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Apple Watch" class="product-image">
+                    <div class="product-info">
+                        <h3 class="product-title">Apple Watch Series 8</h3>
+                        <p class="product-description">Suivi santé avancé et design élégant</p>
+                        <div class="product-price">
+                            <span class="current-price">459$</span>
+                        </div>
+                        <div class="product-rating">
+                            <span class="rating-count">(42)</span>
+                        </div>
+                        <button class="btn-add-cart">
+                            <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- feature section -->
+
+    <section id="appropos" class="features-section">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-item">
+                    <i class="fas fa-shipping-fast"></i>
+                    <h3>Livraison Gratuite</h3>
+                    <p>Livraison offerte dès 50$ d'achat</p>
+                </div>
+
+                <div class="feature-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Paiement sécurisé</h3>
+                    <p>Transactions 100% sécurisé</p>
+                </div>
+
+                <div class="feature-item">
+                    <i class="fas fa-undo-alt"></i>
+                    <h3>Retour Facile</h3>
+                    <p>30 jours pour changer d'avis</p>
+                </div>
+
+                <div class="feature-item">
+                    <i class="fas fa-headset"></i>
+                    <h3>Support 24/7</h3>
+                    <p>Notre équipe vous accompagne</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+     <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Restez Informé</h2>
+                <p>Recevez nos offres exclusives et nouveautés en avant-première</p>
+
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Votre email" required>
+                    <button type="submit" class="btn-primary">S'abonner</button>
+                </form>
+
+            </div>
+        </div>
+     </section>
+
+     <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-shopping-cart"></i> TechStore</h3>
+                    <p>Votre partenaire tech de confiance depuis 2020</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Liens Rapides</h4>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#produits">Produits</a></li>
+                        <li><a href="#apropos">À propos</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Catégories</h4>
+                    <ul>
+                        <li><a href="#">Smartphones</a></li>
+                        <li><a href="#">Ordinateurs</a></li>
+                        <li><a href="#">Accessoires</a></li>
+                        <li><a href="#">Audio</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-phone"></i> contact@techstore.fr</p>
+                    <p><i class="fas fa-phone"></i> 01 23 45 67 89</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 TechStore. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
